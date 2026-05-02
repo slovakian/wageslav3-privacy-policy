@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WageSlav3 — Privacy Policy</title>
+  <meta name="description" content="Privacy policy for the WageSlav3 browser extension." />
+  <style>
+    :root {
+      --bg: #0c0e12;
+      --panel: #12161c;
+      --border: #2a3444;
+      --text: #d4dae6;
+      --muted: #8b95a8;
+      --accent: #7ee787;
+      --accent-dim: #56d364;
+      --link: #79c0ff;
+      --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Monaco, "Courier New", monospace;
+      --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .shell {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    .window {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--panel);
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35), 0 18px 48px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+    .titlebar {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1rem;
+      border-bottom: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.25);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.02em;
+      color: var(--muted);
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #484f58;
+    }
+    .dot:nth-child(1) {
+      background: #ff5f56;
+    }
+    .dot:nth-child(2) {
+      background: #ffbd2e;
+    }
+    .dot:nth-child(3) {
+      background: #27c93f;
+    }
+    .titlebar span.label {
+      margin-left: 0.35rem;
+      flex: 1;
+      color: var(--muted);
+    }
+    .content {
+      padding: 2rem 2rem 2.5rem;
+    }
+    @media (max-width: 520px) {
+      .content {
+        padding: 1.5rem 1.25rem 2rem;
+      }
+    }
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: 1.55rem;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+      font-family: var(--font-mono);
+    }
+    .meta {
+      margin: 0 0 2rem;
+      font-size: 0.875rem;
+      color: var(--muted);
+      font-family: var(--font-mono);
+    }
+    .meta::before {
+      content: "$ ";
+      color: var(--accent-dim);
+      user-select: none;
+    }
+    h2 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: #e6edf3;
+      font-family: var(--font-mono);
+    }
+    h2:first-of-type {
+      margin-top: 0;
+    }
+    p {
+      margin: 0 0 1rem;
+      color: var(--text);
+    }
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+      color: var(--text);
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    li strong {
+      color: #f0f3f7;
+      font-weight: 600;
+    }
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    a:hover {
+      color: #a5d6ff;
+    }
+    .prompt-line {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px dashed var(--border);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .prompt-line::before {
+      content: "~ ";
+      color: var(--accent-dim);
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="window">
+      <div class="titlebar" aria-hidden="true">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="label">wageslav3 — privacy-policy.txt</span>
+      </div>
+      <main class="content">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Last updated: April 30, 2025</p>
+
+        <section>
+          <h2>Overview</h2>
+          <p>
+            WageSlav3 (&quot;we&quot;, &quot;our&quot;, or &quot;the extension&quot;) is a browser extension that converts
+            prices on webpages into equivalent work time based on your hourly wage. We are
+            committed to protecting your privacy. This policy explains what information the
+            extension accesses and how it is handled.
+          </p>
+        </section>
+
+        <section>
+          <h2>Information We Do Not Collect</h2>
+          <p>
+            We do not collect, store, transmit, or share any personal data or browsing data.
+            Specifically:
+          </p>
+          <ul>
+            <li>
+              <strong>Page content:</strong> The extension reads webpage content to detect and
+              annotate prices. This processing happens entirely in your browser. None of the
+              page content you visit is ever sent to our servers or any third party.
+            </li>
+            <li>
+              <strong>Browsing history:</strong> We do not record, track, or transmit the URLs
+              or pages you visit.
+            </li>
+            <li>
+              <strong>Personal information:</strong> We do not ask for, collect, or store your
+              name, email address, or any other personally identifiable information.
+            </li>
+            <li>
+              <strong>Wage settings:</strong> Your wage and currency preferences are stored
+              locally in your browser using the browser&apos;s built-in storage. This data never
+              leaves your device.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>How the Extension Works</h2>
+          <p>
+            When you visit a webpage, the extension reads the page&apos;s text content to identify
+            prices and convert them to an equivalent in work time. This analysis is performed
+            locally within your browser. No data is sent externally at any point during this
+            process.
+          </p>
+        </section>
+
+        <section>
+          <h2>Local Storage</h2>
+          <p>
+            The extension may store your preferences (such as your hourly wage and preferred
+            currency) using your browser&apos;s local extension storage. This data is stored only
+            on your device and is not accessible to us or any third party.
+          </p>
+        </section>
+
+        <section>
+          <h2>Third-Party Services</h2>
+          <p>
+            The extension does not integrate with or send data to any third-party analytics,
+            advertising, or tracking services.
+          </p>
+        </section>
+
+        <section>
+          <h2>Changes to This Policy</h2>
+          <p>
+            If we make material changes to this privacy policy, we will update the &quot;last
+            updated&quot; date above and publish the revised policy on this page.
+          </p>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <p>
+            If you have any questions about this privacy policy, please open an issue on our
+            GitHub repository or contact us at
+            <a href="mailto:derproka@gmail.com">derproka@gmail.com</a>.
+          </p>
+        </section>
+
+        <p class="prompt-line">End of document.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
